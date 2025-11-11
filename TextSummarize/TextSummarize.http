@@ -1,0 +1,6 @@
+@TextSummarize_HostAddress = http://localhost:5007
+
+GET {{TextSummarize_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
